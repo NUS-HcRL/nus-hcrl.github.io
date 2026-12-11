@@ -24,6 +24,7 @@ intro_text: >
 news_title: News
 ---
 
+<p>2026.12: We are delighted to receive the NVIDIA Academic Grant for the second time, supporting our research on deformable simulation and robot learning for humanoid manipulation. We are grateful for the continued and generous support!.</p>
 <p>2026.12: We are delighted to give a seminar on robot learning with contact-rich simulation at the <a href="https://www.tcoptrob.org/seminars/">IEEE RAS Technical Committee on Optimization for Robotics</a>.</p>
 <p>2026.11: We are delighted to organize a special issue on <a href="https://link.springer.com/collections/dddjahjdji/">Synthetic Data for Robot Learning</a> in <em>Autonomous Robots</em>. We warmly welcome your submissions!</p>
 <p>2026.11: We organized the <a href="https://beyondrigidbodies.github.io/">Beyond Rigid Bodies × Newton for Robotics Workshop</a> in SIGGRAPH Asia.</p>
