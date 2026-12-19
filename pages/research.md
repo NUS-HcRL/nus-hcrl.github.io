@@ -321,7 +321,7 @@ permalink: /research
             <div class="publication-venue">International Conference on Robotics and Automation (ICRA) 2025</div>
             <div class="publication-links">
                 <a href="https://arxiv.org/abs/2410.03076" class="publication-link">Paper</a>
-                <a href="https://youtu.be/NcmkAH_nwvw?si=5__f_sXjnYRC9ciD" class="publication-link">Video</a>
+                <a href="https://youtu.be/Z3M1l_fMooE?si=ne1rjqXAtytCN2Ym" class="publication-link">Video</a>
                 <a href="https://github.com/google-deepmind/mujoco/blob/main/mjx/training_apg.ipynb" class="publication-link">Code</a> (Integrated into official MuJoCo MJX)
             </div>
         </div>
