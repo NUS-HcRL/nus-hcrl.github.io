@@ -91,7 +91,7 @@ permalink: /research
         </div>
         <div class="publication-info">
             <div class="publication-title">RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation</div>
-            <div class="publication-authors">Pengzhi Yang, Xinyu Wang, Pengyu Jing, Kehan Wen, Yiduo Qu, Zhenhao Huang, Minghao Fu, Xin Liu, Yaheng Shen, Fan Shi</div>
+            <div class="publication-authors">Pengzhi Yang*, Xinyu Wang*, Pengyu Jing*, Kehan Wen*, Yiduo Qu, Zhenhao Huang, Minghao Fu, Xin Liu, Yaheng Shen, Fan Shi</div>
             <div class="publication-venue">Conference on Robot Learning (CoRL) 2026</div>
             <div class="publication-links">
                 <a href="https://rarm-robotics.github.io/" class="publication-link">Project</a> 
@@ -105,7 +105,7 @@ permalink: /research
         </div>
         <div class="publication-info">
             <div class="publication-title">Enabling Robust Cloth Manipulation via Inference-Time Simulator-in-the-Loop Refinement</div>
-            <div class="publication-authors">Xin Liu, Yulin Li, Ziming Li, Pengyu Jing, Zhenhao Huang, Bingyang Zhou, Ziqiu Zeng, Siyuan Luo, Chenkun Qi, Fan Shi</div>
+            <div class="publication-authors">Xin Liu*, Yulin Li*, Ziming Li, Pengyu Jing, Zhenhao Huang, Bingyang Zhou, Ziqiu Zeng, Siyuan Luo, Chenkun Qi, Fan Shi</div>
             <div class="publication-venue">Conference on Robot Learning (CoRL) 2026 (<strong>Spotlight · Top 3.4% of Submissions</strong>)</div>
             <div class="publication-links">
                 <a href="https://silr-cloth.github.io/" class="publication-link">Project</a> 
@@ -145,7 +145,7 @@ permalink: /research
         </div>
         <div class="publication-info">
             <div class="publication-title">FLASH: Fast Learning via GPU-Accelerated Simulation for High-Fidelity Deformable Manipulation in Minutes</div>
-            <div class="publication-authors">Siyuan Luo, Bingyang Zhou, Chong Zhang, Xin Liu, Zhenhao Huang, Gang Yang, Zhengtao Han, Xiaotian Hu, Eric Yang, Rymon Yu, Ziqiu Zeng, Fan Shi</div>
+            <div class="publication-authors">Siyuan Luo*, Bingyang Zhou*, Chong Zhang*, Xin Liu, Zhenhao Huang, Gang Yang, Zhengtao Han, Xiaotian Hu, Eric Yang, Rymon Yu, Ziqiu Zeng, Fan Shi</div>
             <div class="publication-venue">International Symposium of Robotics Research (ISRR) 2026</div>
             <div class="publication-links">
                 <a href="https://arxiv.org/abs/2604.17513" class="publication-link" target="_blank">Paper</a>
